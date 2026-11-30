@@ -78,7 +78,7 @@
     "descricao": "Informe Mensal"
   },
   "GARE11": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-11-30"
   },
   "BBAS3_44747": {
     "status": "ok",
@@ -123,7 +123,7 @@
     "descricao": "Diretoria"
   },
   "BBDC4": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-11-30"
   },
   "ABEV3_42735": {
     "status": "ok",
@@ -3680,5 +3680,17 @@
     "url": "https://manjubinhainvestidor.com.br/klbn11-klabin-analise-de-calendario-de-eventos-corporativos-11-2026/",
     "data": "2026-11-28",
     "descricao": "Calendário de Eventos Corporativos"
+  },
+  "GARE11_30383": {
+    "status": "ok",
+    "url": "https://manjubinhainvestidor.com.br/gare11-dividendos-e-analise-informe-mensal-11-2026/",
+    "data": "2026-11-30",
+    "descricao": "Informe Mensal"
+  },
+  "BBDC4_53623": {
+    "status": "ok",
+    "url": "https://manjubinhainvestidor.com.br/bbdc4-bradesco-analise-de-fato-relevante-11-2026/",
+    "data": "2026-11-30",
+    "descricao": "Fato Relevante"
   }
 }
