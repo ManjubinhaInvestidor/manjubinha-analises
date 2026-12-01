@@ -114,7 +114,7 @@
     "descricao": "Fatos Relevantes"
   },
   "GGRC11": {
-    "ultima": "2026-11-20"
+    "ultima": "2026-12-01"
   },
   "BBDC4_44887": {
     "status": "ok",
@@ -168,7 +168,7 @@
     "descricao": "Conselho de Administração"
   },
   "CPLE6": {
-    "ultima": "2026-11-20"
+    "ultima": "2026-12-01"
   },
   "BTLG11_23251": {
     "status": "ok",
@@ -3708,5 +3708,11 @@
     "url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-comunicado-ao-mercado-12-2026/",
     "data": "2026-12-01",
     "descricao": "Comunicado ao Mercado"
+  },
+  "CPLE6_53685": {
+    "status": "ok",
+    "url": "https://manjubinhainvestidor.com.br/cple6-copel-analise-de-demonstracoes-financeiras-adicionais-12-2026/",
+    "data": "2026-12-01",
+    "descricao": "Demonstrações Financeiras Adicionais"
   }
 }
