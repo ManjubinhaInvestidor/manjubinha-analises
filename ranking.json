@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-30",
+  "ultima_atualizacao": "2026-12-01",
   "proxima_atualizacao": "2026-07-25",
   "metodologia": {
     "ordenacao": "Soma das posicoes nos 4 pilares (liquidez com peso 2). Menor soma = melhor colocado.",
@@ -528,7 +528,7 @@
       "ticker": "BPAC11",
       "nome": "BTG Pactual",
       "setor": "Financeiro",
-      "post_url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-demonstracoes-financeiras-adicionais-11-2026/",
+      "post_url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-comunicado-ao-mercado-12-2026/",
       "metricas": {
         "liquidez_diaria": 1170690000.0,
         "dy_12m": 2.74,

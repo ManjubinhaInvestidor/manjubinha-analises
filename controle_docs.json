@@ -393,7 +393,7 @@
     "descricao": "Informe Mensal"
   },
   "VCJR11": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-12-01"
   },
   "KLBN11_44777": {
     "status": "ok",
@@ -411,7 +411,7 @@
     "descricao": "Comunicado ao Mercado"
   },
   "BPAC11": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-12-01"
   },
   "BRCO11_23147": {
     "status": "ok",
@@ -3696,5 +3696,17 @@
   "TAEE11_53736": {
     "status": "sem_analise",
     "data": "2026-12-01"
+  },
+  "VCJR11_30539": {
+    "status": "ok",
+    "url": "https://manjubinhainvestidor.com.br/vcjr11-dividendos-e-analise-informe-mensal-12-2026/",
+    "data": "2026-12-01",
+    "descricao": "Informe Mensal"
+  },
+  "BPAC11_53673": {
+    "status": "ok",
+    "url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-comunicado-ao-mercado-12-2026/",
+    "data": "2026-12-01",
+    "descricao": "Comunicado ao Mercado"
   }
 }
