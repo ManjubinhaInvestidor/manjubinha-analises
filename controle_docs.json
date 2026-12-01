@@ -159,7 +159,7 @@
     "descricao": "Comunicado ao Mercado"
   },
   "TAEE11": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-12-01"
   },
   "CPLE6_44918": {
     "status": "ok",
@@ -384,7 +384,7 @@
     "descricao": "Outros Comunicados"
   },
   "RBRF11": {
-    "ultima": "2026-11-19"
+    "ultima": "2026-12-01"
   },
   "VCJR11_23505": {
     "status": "ok",
@@ -3692,5 +3692,9 @@
     "url": "https://manjubinhainvestidor.com.br/bbdc4-bradesco-analise-de-fato-relevante-11-2026/",
     "data": "2026-11-30",
     "descricao": "Fato Relevante"
+  },
+  "TAEE11_53736": {
+    "status": "sem_analise",
+    "data": "2026-12-01"
   }
 }
