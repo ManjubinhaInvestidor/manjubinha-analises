@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-01",
+  "ultima_atualizacao": "2026-12-02",
   "proxima_atualizacao": "2026-07-25",
   "metodologia": {
     "ordenacao": "Soma das posicoes nos 4 pilares (liquidez com peso 2). Menor soma = melhor colocado.",
@@ -15,84 +15,20 @@
       "segmento": "TVM",
       "post_url": "https://manjubinhainvestidor.com.br/kncr11-dividendos-e-analise-relatorio-gerencial-11-2026/",
       "metricas": {
-        "liquidez_diaria": 29432600.0,
-        "dy_12m": 13.1,
-        "p_vp": 1.02,
-        "anos_listado": 12.2,
-        "retorno_total_24m": 30.1
+        "liquidez_diaria": 31276300.0,
+        "dy_12m": 11.97,
+        "p_vp": 1.01,
+        "anos_listado": 12.3,
+        "retorno_total_24m": 31.0
       },
       "posicoes": {
         "liquidez": 1,
         "perenidade": 2,
-        "renda": 8,
-        "valorizacao": 3
+        "renda": 7,
+        "valorizacao": 9
       },
-      "score": 15,
+      "score": 20,
       "destaque": "Maior liquidez da lista"
-    },
-    {
-      "ticker": "MXRF11",
-      "nome": "Maxi Renda",
-      "tipo": "Papel",
-      "segmento": "TVM",
-      "post_url": "https://manjubinhainvestidor.com.br/mxrf11-dividendos-e-analise-relatorio-gerencial-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 26555800.0,
-        "dy_12m": 14.41,
-        "p_vp": 0.95,
-        "anos_listado": 12.2,
-        "retorno_total_24m": 19.0
-      },
-      "posicoes": {
-        "liquidez": 2,
-        "perenidade": 3,
-        "renda": 5,
-        "valorizacao": 8
-      },
-      "score": 20
-    },
-    {
-      "ticker": "CPTS11",
-      "nome": "Capitania Securities II",
-      "tipo": "Papel",
-      "segmento": "TVM",
-      "post_url": "https://manjubinhainvestidor.com.br/cpts11-dividendos-e-analise-informe-mensal-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 7250550.0,
-        "dy_12m": 15.24,
-        "p_vp": 0.84,
-        "anos_listado": 9.1,
-        "retorno_total_24m": 30.3
-      },
-      "posicoes": {
-        "liquidez": 10,
-        "perenidade": 6,
-        "renda": 1,
-        "valorizacao": 2
-      },
-      "score": 29,
-      "destaque": "Maior renda da lista"
-    },
-    {
-      "ticker": "BTLG11",
-      "nome": "BTG Pactual Logistica",
-      "tipo": "Tijolo",
-      "segmento": "Logistico",
-      "post_url": "https://manjubinhainvestidor.com.br/btlg11-dividendos-e-analise-oferta-publica-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 25103600.0,
-        "dy_12m": 9.75,
-        "p_vp": 0.92,
-        "anos_listado": 12.2,
-        "retorno_total_24m": 24.1
-      },
-      "posicoes": {
-        "liquidez": 3,
-        "perenidade": 4,
-        "renda": 14,
-        "valorizacao": 6
-      },
-      "score": 30
     },
     {
       "ticker": "XPML11",
@@ -101,42 +37,83 @@
       "segmento": "Shoppings",
       "post_url": "https://manjubinhainvestidor.com.br/xpml11-dividendos-e-analise-outros-comunicados-11-2026/",
       "metricas": {
-        "liquidez_diaria": 23652500.0,
-        "dy_12m": 11.3,
-        "p_vp": 0.9,
-        "anos_listado": 6.4,
-        "retorno_total_24m": 738.9
+        "liquidez_diaria": 29409900.0,
+        "dy_12m": 11.12,
+        "p_vp": 0.86,
+        "anos_listado": 6.5,
+        "retorno_total_24m": 741.8
       },
       "posicoes": {
-        "liquidez": 4,
-        "perenidade": 15,
-        "renda": 9,
+        "liquidez": 2,
+        "perenidade": 14,
+        "renda": 8,
         "valorizacao": 1
       },
-      "score": 33,
+      "score": 27,
       "destaque": "Maior valorizacao da lista"
     },
     {
-      "ticker": "HGLG11",
-      "nome": "CSHG Logistica",
-      "tipo": "Tijolo",
-      "segmento": "Logistico",
-      "post_url": "https://manjubinhainvestidor.com.br/hglg11-dividendos-e-analise-relatorio-gerencial-11-2026/",
+      "ticker": "MXRF11",
+      "nome": "Maxi Renda",
+      "tipo": "Papel",
+      "segmento": "TVM",
+      "post_url": "https://manjubinhainvestidor.com.br/mxrf11-dividendos-e-analise-relatorio-gerencial-11-2026/",
       "metricas": {
-        "liquidez_diaria": 22454800.0,
-        "dy_12m": 8.9,
-        "p_vp": 0.9,
-        "anos_listado": 15.7,
-        "retorno_total_24m": 12.1
+        "liquidez_diaria": 25722100.0,
+        "dy_12m": 12.11,
+        "p_vp": 0.96,
+        "anos_listado": 12.3,
+        "retorno_total_24m": 22.2
       },
       "posicoes": {
-        "liquidez": 5,
-        "perenidade": 1,
-        "renda": 15,
-        "valorizacao": 13
+        "liquidez": 4,
+        "perenidade": 3,
+        "renda": 6,
+        "valorizacao": 12
       },
-      "score": 39,
-      "destaque": "Mais antigo da lista"
+      "score": 29
+    },
+    {
+      "ticker": "BTLG11",
+      "nome": "BTG Pactual Logistica",
+      "tipo": "Tijolo",
+      "segmento": "Logistico",
+      "post_url": "https://manjubinhainvestidor.com.br/btlg11-dividendos-e-analise-oferta-publica-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 26417400.0,
+        "dy_12m": 9.8,
+        "p_vp": 0.92,
+        "anos_listado": 12.3,
+        "retorno_total_24m": 23.6
+      },
+      "posicoes": {
+        "liquidez": 3,
+        "perenidade": 4,
+        "renda": 10,
+        "valorizacao": 10
+      },
+      "score": 30
+    },
+    {
+      "ticker": "CPTS11",
+      "nome": "Capitania Securities II",
+      "tipo": "Papel",
+      "segmento": "TVM",
+      "post_url": "https://manjubinhainvestidor.com.br/cpts11-dividendos-e-analise-informe-mensal-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 7820000.0,
+        "dy_12m": 15.41,
+        "p_vp": 0.82,
+        "anos_listado": 9.1,
+        "retorno_total_24m": 43.1
+      },
+      "posicoes": {
+        "liquidez": 10,
+        "perenidade": 6,
+        "renda": 2,
+        "valorizacao": 2
+      },
+      "score": 30
     },
     {
       "ticker": "GGRC11",
@@ -145,19 +122,41 @@
       "segmento": "Logistico",
       "post_url": "https://manjubinhainvestidor.com.br/ggrc11-dividendos-e-analise-relatorio-gerencial-11-2026/",
       "metricas": {
-        "liquidez_diaria": 15372700.0,
-        "dy_12m": 14.0,
-        "p_vp": 0.78,
+        "liquidez_diaria": 14981000.0,
+        "dy_12m": 14.26,
+        "p_vp": 0.76,
         "anos_listado": 9.1,
-        "retorno_total_24m": 5.6
+        "retorno_total_24m": 10.3
       },
       "posicoes": {
         "liquidez": 6,
         "perenidade": 7,
-        "renda": 6,
+        "renda": 4,
         "valorizacao": 15
       },
-      "score": 40
+      "score": 38
+    },
+    {
+      "ticker": "HGLG11",
+      "nome": "CSHG Logistica",
+      "tipo": "Tijolo",
+      "segmento": "Logistico",
+      "post_url": "https://manjubinhainvestidor.com.br/hglg11-dividendos-e-analise-relatorio-gerencial-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 18797100.0,
+        "dy_12m": 8.49,
+        "p_vp": 0.87,
+        "anos_listado": 15.8,
+        "retorno_total_24m": 13.2
+      },
+      "posicoes": {
+        "liquidez": 5,
+        "perenidade": 1,
+        "renda": 14,
+        "valorizacao": 14
+      },
+      "score": 39,
+      "destaque": "Mais antigo da lista"
     },
     {
       "ticker": "KNRI11",
@@ -166,40 +165,19 @@
       "segmento": null,
       "post_url": "https://manjubinhainvestidor.com.br/knri11-dividendos-e-analise-outros-comunicados-11-2026/",
       "metricas": {
-        "liquidez_diaria": 8331870.0,
-        "dy_12m": 8.71,
-        "p_vp": 0.92,
-        "anos_listado": 12.2,
-        "retorno_total_24m": 28.4
+        "liquidez_diaria": 8030670.0,
+        "dy_12m": 8.2,
+        "p_vp": 0.91,
+        "anos_listado": 12.3,
+        "retorno_total_24m": 37.3
       },
       "posicoes": {
         "liquidez": 9,
         "perenidade": 5,
-        "renda": 16,
-        "valorizacao": 4
+        "renda": 15,
+        "valorizacao": 3
       },
-      "score": 43
-    },
-    {
-      "ticker": "BRCO11",
-      "nome": "Bresco Logistica",
-      "tipo": "Tijolo",
-      "segmento": "Logistico",
-      "post_url": "https://manjubinhainvestidor.com.br/brco11-dividendos-e-analise-informe-mensal-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 9745850.0,
-        "dy_12m": 10.35,
-        "p_vp": 0.92,
-        "anos_listado": 6.9,
-        "retorno_total_24m": 20.2
-      },
-      "posicoes": {
-        "liquidez": 7,
-        "perenidade": 12,
-        "renda": 11,
-        "valorizacao": 7
-      },
-      "score": 44
+      "score": 41
     },
     {
       "ticker": "VISC11",
@@ -208,82 +186,40 @@
       "segmento": "Shoppings",
       "post_url": "https://manjubinhainvestidor.com.br/visc11-dividendos-e-analise-informe-mensal-11-2026/",
       "metricas": {
-        "liquidez_diaria": 9515640.0,
-        "dy_12m": 9.99,
-        "p_vp": 0.86,
-        "anos_listado": 9.0,
-        "retorno_total_24m": 17.2
+        "liquidez_diaria": 9399350.0,
+        "dy_12m": 8.93,
+        "p_vp": 0.87,
+        "anos_listado": 9.1,
+        "retorno_total_24m": 32.1
+      },
+      "posicoes": {
+        "liquidez": 7,
+        "perenidade": 8,
+        "renda": 13,
+        "valorizacao": 7
+      },
+      "score": 42
+    },
+    {
+      "ticker": "BRCO11",
+      "nome": "Bresco Logistica",
+      "tipo": "Tijolo",
+      "segmento": "Logistico",
+      "post_url": "https://manjubinhainvestidor.com.br/brco11-dividendos-e-analise-informe-mensal-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 9369450.0,
+        "dy_12m": 9.46,
+        "p_vp": 0.92,
+        "anos_listado": 7.0,
+        "retorno_total_24m": 32.5
       },
       "posicoes": {
         "liquidez": 8,
-        "perenidade": 8,
-        "renda": 13,
-        "valorizacao": 10
+        "perenidade": 11,
+        "renda": 11,
+        "valorizacao": 6
       },
-      "score": 47
-    },
-    {
-      "ticker": "RBRR11",
-      "nome": "RBR High Grade",
-      "tipo": "Papel",
-      "segmento": "TVM",
-      "post_url": "https://manjubinhainvestidor.com.br/rbrr11-dividendos-e-analise-relatorio-gerencial-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 4806510.0,
-        "dy_12m": 15.0,
-        "p_vp": 0.7,
-        "anos_listado": 8.5,
-        "retorno_total_24m": -1.0
-      },
-      "posicoes": {
-        "liquidez": 13,
-        "perenidade": 10,
-        "renda": 2,
-        "valorizacao": 16
-      },
-      "score": 54
-    },
-    {
-      "ticker": "ALZR11",
-      "nome": "Alianza Trust Renda",
-      "tipo": "Tijolo",
-      "segmento": "Logistico",
-      "post_url": "https://manjubinhainvestidor.com.br/alzr11-dividendos-e-analise-relatorio-gerencial-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 5905680.0,
-        "dy_12m": 10.28,
-        "p_vp": 0.91,
-        "anos_listado": 8.8,
-        "retorno_total_24m": 16.8
-      },
-      "posicoes": {
-        "liquidez": 12,
-        "perenidade": 9,
-        "renda": 12,
-        "valorizacao": 11
-      },
-      "score": 56
-    },
-    {
-      "ticker": "RECR11",
-      "nome": "REC Recebiveis Imob.",
-      "tipo": "Papel",
-      "segmento": "TVM",
-      "post_url": "https://manjubinhainvestidor.com.br/recr11-dividendos-e-analise-informe-mensal-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 3847760.0,
-        "dy_12m": 14.91,
-        "p_vp": 0.8,
-        "anos_listado": 5.4,
-        "retorno_total_24m": 17.7
-      },
-      "posicoes": {
-        "liquidez": 14,
-        "perenidade": 16,
-        "renda": 3,
-        "valorizacao": 9
-      },
-      "score": 56
+      "score": 44
     },
     {
       "ticker": "HSML11",
@@ -292,19 +228,40 @@
       "segmento": "Shoppings",
       "post_url": "https://manjubinhainvestidor.com.br/hsml11-dividendos-e-analise-informe-mensal-11-2026/",
       "metricas": {
-        "liquidez_diaria": 6181750.0,
-        "dy_12m": 10.76,
+        "liquidez_diaria": 6728340.0,
+        "dy_12m": 9.89,
         "p_vp": 0.81,
-        "anos_listado": 7.2,
-        "retorno_total_24m": 11.5
+        "anos_listado": 7.3,
+        "retorno_total_24m": 34.2
       },
       "posicoes": {
         "liquidez": 11,
-        "perenidade": 11,
-        "renda": 10,
-        "valorizacao": 14
+        "perenidade": 10,
+        "renda": 9,
+        "valorizacao": 4
       },
-      "score": 57
+      "score": 45
+    },
+    {
+      "ticker": "RECR11",
+      "nome": "REC Recebiveis Imob.",
+      "tipo": "Papel",
+      "segmento": "TVM",
+      "post_url": "https://manjubinhainvestidor.com.br/recr11-dividendos-e-analise-informe-mensal-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 3939360.0,
+        "dy_12m": 15.01,
+        "p_vp": 0.8,
+        "anos_listado": 5.5,
+        "retorno_total_24m": 32.1
+      },
+      "posicoes": {
+        "liquidez": 13,
+        "perenidade": 15,
+        "renda": 3,
+        "valorizacao": 8
+      },
+      "score": 52
     },
     {
       "ticker": "XPCI11",
@@ -312,19 +269,19 @@
       "tipo": "Papel",
       "segmento": "TVM",
       "metricas": {
-        "liquidez_diaria": 1668250.0,
-        "dy_12m": 13.76,
-        "p_vp": 0.86,
-        "anos_listado": 6.9,
-        "retorno_total_24m": 24.9
+        "liquidez_diaria": 1878210.0,
+        "dy_12m": 12.71,
+        "p_vp": 0.85,
+        "anos_listado": 7.0,
+        "retorno_total_24m": 33.6
       },
       "posicoes": {
-        "liquidez": 16,
-        "perenidade": 13,
-        "renda": 7,
+        "liquidez": 15,
+        "perenidade": 12,
+        "renda": 5,
         "valorizacao": 5
       },
-      "score": 57
+      "score": 52
     },
     {
       "ticker": "VGIP11",
@@ -333,19 +290,41 @@
       "segmento": "TVM",
       "post_url": "https://manjubinhainvestidor.com.br/vgip11-dividendos-e-analise-relatorio-gerencial-11-2026/",
       "metricas": {
-        "liquidez_diaria": 2079870.0,
-        "dy_12m": 14.74,
-        "p_vp": 0.75,
-        "anos_listado": 6.6,
-        "retorno_total_24m": 15.3
+        "liquidez_diaria": 2397330.0,
+        "dy_12m": 15.76,
+        "p_vp": 0.7,
+        "anos_listado": 6.7,
+        "retorno_total_24m": 17.8
       },
       "posicoes": {
-        "liquidez": 15,
-        "perenidade": 14,
-        "renda": 4,
-        "valorizacao": 12
+        "liquidez": 14,
+        "perenidade": 13,
+        "renda": 1,
+        "valorizacao": 13
       },
-      "score": 60
+      "score": 55,
+      "destaque": "Maior renda da lista"
+    },
+    {
+      "ticker": "ALZR11",
+      "nome": "Alianza Trust Renda",
+      "tipo": "Tijolo",
+      "segmento": "Logistico",
+      "post_url": "https://manjubinhainvestidor.com.br/alzr11-dividendos-e-analise-relatorio-gerencial-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 4118980.0,
+        "dy_12m": 9.2,
+        "p_vp": 0.92,
+        "anos_listado": 8.9,
+        "retorno_total_24m": 22.9
+      },
+      "posicoes": {
+        "liquidez": 12,
+        "perenidade": 9,
+        "renda": 12,
+        "valorizacao": 11
+      },
+      "score": 56
     }
   ],
   "acoes": [
@@ -355,21 +334,21 @@
       "setor": "Commodities",
       "post_url": "https://manjubinhainvestidor.com.br/petr4-petrobras-analise-de-informacao-prestada-as-bolsas-estrangeiras-11-2026/",
       "metricas": {
-        "liquidez_diaria": 2559440000.0,
-        "dy_12m": 6.91,
-        "p_vp": 1.41,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 72.5,
-        "retorno_total_5a": 456.7,
+        "liquidez_diaria": 2776070000.0,
+        "dy_12m": 8.72,
+        "p_vp": 1.07,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 31.5,
+        "retorno_total_5a": 289.2,
         "tag_along": 100
       },
       "posicoes": {
         "liquidez": 1,
         "perenidade": 1,
-        "renda": 10,
-        "valorizacao": 4
+        "renda": 3,
+        "valorizacao": 14
       },
-      "score": 17,
+      "score": 20,
       "destaque": "Maior liquidez da lista"
     },
     {
@@ -378,21 +357,22 @@
       "setor": "Commodities",
       "post_url": "https://manjubinhainvestidor.com.br/vale3-vale-analise-de-comunicado-ao-mercado-11-2026-2/",
       "metricas": {
-        "liquidez_diaria": 1961190000.0,
-        "dy_12m": 9.04,
-        "p_vp": 1.41,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 32.3,
-        "retorno_total_5a": 19.1,
+        "liquidez_diaria": 1873460000.0,
+        "dy_12m": 9.83,
+        "p_vp": 1.3,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 23.7,
+        "retorno_total_5a": 7.7,
         "tag_along": 100
       },
       "posicoes": {
         "liquidez": 2,
         "perenidade": 2,
-        "renda": 4,
-        "valorizacao": 14
+        "renda": 1,
+        "valorizacao": 15
       },
-      "score": 24
+      "score": 22,
+      "destaque": "Maior renda da lista"
     },
     {
       "ticker": "ITUB4",
@@ -400,12 +380,12 @@
       "setor": "Financeiro",
       "post_url": "https://manjubinhainvestidor.com.br/itub4-itau-unibanco-analise-de-demonstracoes-financeiras-adicionais-11-2026/",
       "metricas": {
-        "liquidez_diaria": 1623810000.0,
-        "dy_12m": 8.05,
-        "p_vp": 2.05,
+        "liquidez_diaria": 1636960000.0,
+        "dy_12m": 7.32,
+        "p_vp": 2.13,
         "anos_listado": 25.9,
-        "retorno_total_24m": 65.5,
-        "retorno_total_5a": 183.9,
+        "retorno_total_24m": 70.3,
+        "retorno_total_5a": 165.8,
         "tag_along": 80
       },
       "posicoes": {
@@ -421,64 +401,21 @@
       "nome": "Itausa",
       "setor": "Financeiro",
       "metricas": {
-        "liquidez_diaria": 542667000.0,
-        "dy_12m": 9.06,
-        "p_vp": 1.49,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 74.3,
-        "retorno_total_5a": 155.1,
+        "liquidez_diaria": 546720000.0,
+        "dy_12m": 7.92,
+        "p_vp": 1.6,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 87.5,
+        "retorno_total_5a": 155.9,
         "tag_along": 80
       },
       "posicoes": {
         "liquidez": 11,
         "perenidade": 3,
-        "renda": 3,
+        "renda": 5,
         "valorizacao": 3
       },
-      "score": 31
-    },
-    {
-      "ticker": "BBDC4",
-      "nome": "Bradesco",
-      "setor": "Financeiro",
-      "post_url": "https://manjubinhainvestidor.com.br/bbdc4-bradesco-analise-de-fato-relevante-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 1247350000.0,
-        "dy_12m": 11.02,
-        "p_vp": 0.82,
-        "anos_listado": 18.8,
-        "retorno_total_24m": 43.0,
-        "retorno_total_5a": 14.6,
-        "tag_along": 80
-      },
-      "posicoes": {
-        "liquidez": 4,
-        "perenidade": 17,
-        "renda": 2,
-        "valorizacao": 10
-      },
-      "score": 37
-    },
-    {
-      "ticker": "CPLE3",
-      "nome": "Copel",
-      "setor": "Energia",
-      "metricas": {
-        "liquidez_diaria": 395471000.0,
-        "dy_12m": 7.42,
-        "p_vp": 1.77,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 88.3,
-        "retorno_total_5a": 214.2,
-        "tag_along": 100
-      },
-      "posicoes": {
-        "liquidez": 12,
-        "perenidade": 4,
-        "renda": 9,
-        "valorizacao": 2
-      },
-      "score": 39
+      "score": 33
     },
     {
       "ticker": "SBSP3",
@@ -486,88 +423,65 @@
       "setor": "Energia",
       "post_url": "https://manjubinhainvestidor.com.br/sbsp3-sabesp-analise-de-aviso-aos-acionistas-11-2026/",
       "metricas": {
-        "liquidez_diaria": 755020000.0,
-        "dy_12m": 2.73,
-        "p_vp": 1.93,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 52.5,
-        "retorno_total_5a": 258.9,
+        "liquidez_diaria": 864392000.0,
+        "dy_12m": 4.8,
+        "p_vp": 2.24,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 79.3,
+        "retorno_total_5a": 384.9,
         "tag_along": 100
       },
       "posicoes": {
         "liquidez": 8,
         "perenidade": 5,
-        "renda": 18,
-        "valorizacao": 6
+        "renda": 13,
+        "valorizacao": 4
       },
-      "score": 45
+      "score": 38
     },
     {
-      "ticker": "B3SA3",
-      "nome": "B3 Bolsa de Valores",
+      "ticker": "BBDC4",
+      "nome": "Bradesco",
       "setor": "Financeiro",
-      "post_url": "https://manjubinhainvestidor.com.br/b3sa3-b3-bolsa-de-valores-analise-de-comunicado-ao-mercado-11-2026-2/",
+      "post_url": "https://manjubinhainvestidor.com.br/bbdc4-bradesco-analise-de-fato-relevante-11-2026/",
       "metricas": {
-        "liquidez_diaria": 1185070000.0,
-        "dy_12m": 6.84,
-        "p_vp": 3.62,
-        "anos_listado": 19.0,
-        "retorno_total_24m": 41.2,
-        "retorno_total_5a": 44.1,
-        "tag_along": 100
-      },
-      "posicoes": {
-        "liquidez": 5,
-        "perenidade": 15,
-        "renda": 11,
-        "valorizacao": 11
-      },
-      "score": 47
-    },
-    {
-      "ticker": "BPAC11",
-      "nome": "BTG Pactual",
-      "setor": "Financeiro",
-      "post_url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-comunicado-ao-mercado-12-2026/",
-      "metricas": {
-        "liquidez_diaria": 1170690000.0,
-        "dy_12m": 2.74,
-        "p_vp": 2.52,
-        "anos_listado": 9.7,
-        "retorno_total_24m": 98.6,
-        "retorno_total_5a": 179.9,
-        "tag_along": 100
-      },
-      "posicoes": {
-        "liquidez": 6,
-        "perenidade": 20,
-        "renda": 17,
-        "valorizacao": 1
-      },
-      "score": 50,
-      "destaque": "Maior valorizacao da lista"
-    },
-    {
-      "ticker": "VIVT3",
-      "nome": "Telefonica Vivo",
-      "setor": "Telecom",
-      "post_url": "https://manjubinhainvestidor.com.br/vivt3-telefonica-vivo-analise-de-dados-economico-financeiros-11-2026/",
-      "metricas": {
-        "liquidez_diaria": 201624000.0,
-        "dy_12m": 8.37,
-        "p_vp": 1.51,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 49.0,
-        "retorno_total_5a": 71.6,
+        "liquidez_diaria": 1327740000.0,
+        "dy_12m": 9.79,
+        "p_vp": 0.92,
+        "anos_listado": 18.9,
+        "retorno_total_24m": 54.3,
+        "retorno_total_5a": 11.8,
         "tag_along": 80
       },
       "posicoes": {
-        "liquidez": 15,
-        "perenidade": 7,
-        "renda": 6,
-        "valorizacao": 7
+        "liquidez": 5,
+        "perenidade": 18,
+        "renda": 2,
+        "valorizacao": 10
       },
-      "score": 50
+      "score": 40
+    },
+    {
+      "ticker": "CPLE3",
+      "nome": "Copel",
+      "setor": "Energia",
+      "metricas": {
+        "liquidez_diaria": 446355000.0,
+        "dy_12m": 6.7,
+        "p_vp": 1.91,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 106.5,
+        "retorno_total_5a": 243.7,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 13,
+        "perenidade": 4,
+        "renda": 9,
+        "valorizacao": 1
+      },
+      "score": 40,
+      "destaque": "Maior valorizacao da lista"
     },
     {
       "ticker": "ABEV3",
@@ -575,21 +489,87 @@
       "setor": "Consumo",
       "post_url": "https://manjubinhainvestidor.com.br/abev3-ambev-analise-de-press-release-11-2026/",
       "metricas": {
-        "liquidez_diaria": 584632000.0,
-        "dy_12m": 5.9,
-        "p_vp": 2.49,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 34.7,
-        "retorno_total_5a": 19.5,
+        "liquidez_diaria": 658732000.0,
+        "dy_12m": 5.46,
+        "p_vp": 2.69,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 56.3,
+        "retorno_total_5a": 35.4,
         "tag_along": 80
       },
       "posicoes": {
         "liquidez": 10,
-        "perenidade": 6,
+        "perenidade": 7,
         "renda": 12,
-        "valorizacao": 13
+        "valorizacao": 8
       },
-      "score": 51
+      "score": 47
+    },
+    {
+      "ticker": "B3SA3",
+      "nome": "B3 Bolsa de Valores",
+      "setor": "Financeiro",
+      "post_url": "https://manjubinhainvestidor.com.br/b3sa3-b3-bolsa-de-valores-analise-de-comunicado-ao-mercado-11-2026-2/",
+      "metricas": {
+        "liquidez_diaria": 1209200000.0,
+        "dy_12m": 5.55,
+        "p_vp": 4.42,
+        "anos_listado": 19.1,
+        "retorno_total_24m": 66.2,
+        "retorno_total_5a": 40.9,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 7,
+        "perenidade": 16,
+        "renda": 11,
+        "valorizacao": 7
+      },
+      "score": 48
+    },
+    {
+      "ticker": "BPAC11",
+      "nome": "BTG Pactual",
+      "setor": "Financeiro",
+      "post_url": "https://manjubinhainvestidor.com.br/bpac11-btg-pactual-analise-de-comunicado-ao-mercado-12-2026/",
+      "metricas": {
+        "liquidez_diaria": 1376160000.0,
+        "dy_12m": 2.42,
+        "p_vp": 2.78,
+        "anos_listado": 9.8,
+        "retorno_total_24m": 95.7,
+        "retorno_total_5a": 187.5,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 4,
+        "perenidade": 22,
+        "renda": 18,
+        "valorizacao": 2
+      },
+      "score": 50
+    },
+    {
+      "ticker": "VIVT3",
+      "nome": "Telefonica Vivo",
+      "setor": "Telecom",
+      "post_url": "https://manjubinhainvestidor.com.br/vivt3-telefonica-vivo-analise-de-dados-economico-financeiros-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 248890000.0,
+        "dy_12m": 7.14,
+        "p_vp": 1.67,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 54.9,
+        "retorno_total_5a": 91.9,
+        "tag_along": 80
+      },
+      "posicoes": {
+        "liquidez": 16,
+        "perenidade": 6,
+        "renda": 8,
+        "valorizacao": 9
+      },
+      "score": 55
     },
     {
       "ticker": "BBAS3",
@@ -597,43 +577,21 @@
       "setor": "Financeiro",
       "post_url": "https://manjubinhainvestidor.com.br/bbas3-banco-do-brasil-analise-de-comunicado-ao-mercado-11-2026-2/",
       "metricas": {
-        "liquidez_diaria": 1151980000.0,
-        "dy_12m": 4.18,
-        "p_vp": 0.52,
-        "anos_listado": 26.8,
-        "retorno_total_24m": -26.9,
-        "retorno_total_5a": 61.9,
+        "liquidez_diaria": 1214180000.0,
+        "dy_12m": 3.33,
+        "p_vp": 0.54,
+        "anos_listado": 26.9,
+        "retorno_total_24m": -35.4,
+        "retorno_total_5a": 44.8,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 7,
+        "liquidez": 6,
         "perenidade": 8,
-        "renda": 13,
-        "valorizacao": 19
+        "renda": 16,
+        "valorizacao": 21
       },
-      "score": 54
-    },
-    {
-      "ticker": "CPFE3",
-      "nome": "CPFL Energia",
-      "setor": "Energia",
-      "post_url": "https://manjubinhainvestidor.com.br/cpfe3-cpfl-energia-analise-de-conselho-de-administracao-11-2026-2/",
-      "metricas": {
-        "liquidez_diaria": 107890000.0,
-        "dy_12m": 8.91,
-        "p_vp": 2.13,
-        "anos_listado": 26.8,
-        "retorno_total_24m": 43.2,
-        "retorno_total_5a": 103.6,
-        "tag_along": 100
-      },
-      "posicoes": {
-        "liquidez": 18,
-        "perenidade": 9,
-        "renda": 5,
-        "valorizacao": 9
-      },
-      "score": 59
+      "score": 57
     },
     {
       "ticker": "WEGE3",
@@ -641,21 +599,43 @@
       "setor": "Industrial",
       "post_url": "https://manjubinhainvestidor.com.br/wege3-weg-s-a-analise-de-reuniao-da-administracao-11-2026/",
       "metricas": {
-        "liquidez_diaria": 599454000.0,
-        "dy_12m": 4.14,
-        "p_vp": 10.17,
-        "anos_listado": 26.8,
+        "liquidez_diaria": 689765000.0,
+        "dy_12m": 4.05,
+        "p_vp": 10.41,
+        "anos_listado": 26.9,
         "retorno_total_24m": -2.7,
-        "retorno_total_5a": 63.4,
+        "retorno_total_5a": 75.3,
         "tag_along": 100
       },
       "posicoes": {
         "liquidez": 9,
         "perenidade": 10,
         "renda": 14,
-        "valorizacao": 18
+        "valorizacao": 19
       },
-      "score": 60
+      "score": 61
+    },
+    {
+      "ticker": "CPFE3",
+      "nome": "CPFL Energia",
+      "setor": "Energia",
+      "post_url": "https://manjubinhainvestidor.com.br/cpfe3-cpfl-energia-analise-de-conselho-de-administracao-11-2026-2/",
+      "metricas": {
+        "liquidez_diaria": 109087000.0,
+        "dy_12m": 8.55,
+        "p_vp": 2.1,
+        "anos_listado": 26.9,
+        "retorno_total_24m": 39.9,
+        "retorno_total_5a": 99.4,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 19,
+        "perenidade": 9,
+        "renda": 4,
+        "valorizacao": 12
+      },
+      "score": 63
     },
     {
       "ticker": "TAEE11",
@@ -663,44 +643,21 @@
       "setor": "Energia",
       "post_url": "https://manjubinhainvestidor.com.br/taee11-taesa-analise-de-aviso-aos-debenturistas-11-2026/",
       "metricas": {
-        "liquidez_diaria": 108834000.0,
-        "dy_12m": 7.59,
+        "liquidez_diaria": 120150000.0,
+        "dy_12m": 7.76,
         "p_vp": 1.69,
         "anos_listado": 19.0,
-        "retorno_total_24m": 38.3,
-        "retorno_total_5a": 68.2,
+        "retorno_total_24m": 45.9,
+        "retorno_total_5a": 71.5,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 17,
-        "perenidade": 16,
-        "renda": 8,
-        "valorizacao": 12
+        "liquidez": 18,
+        "perenidade": 17,
+        "renda": 6,
+        "valorizacao": 11
       },
       "score": 70
-    },
-    {
-      "ticker": "POMO4",
-      "nome": "Marcopolo",
-      "setor": "Industrial",
-      "post_url": "https://manjubinhainvestidor.com.br/pomo4-marcopolo-analise-de-comunicado-ao-mercado-11-2026-2/",
-      "metricas": {
-        "liquidez_diaria": 90324000.0,
-        "dy_12m": 24.98,
-        "p_vp": 1.09,
-        "anos_listado": 26.8,
-        "retorno_total_24m": -31.6,
-        "retorno_total_5a": 142.7,
-        "tag_along": 100
-      },
-      "posicoes": {
-        "liquidez": 19,
-        "perenidade": 11,
-        "renda": 1,
-        "valorizacao": 20
-      },
-      "score": 70,
-      "destaque": "Maior renda da lista"
     },
     {
       "ticker": "ENGI11",
@@ -708,43 +665,65 @@
       "setor": "Energia",
       "post_url": "https://manjubinhainvestidor.com.br/engi11-energisa-analise-de-aviso-aos-acionistas-11-2026/",
       "metricas": {
-        "liquidez_diaria": 273177000.0,
-        "dy_12m": 2.57,
-        "p_vp": 1.14,
-        "anos_listado": 17.0,
-        "retorno_total_24m": 46.3,
-        "retorno_total_5a": 41.0,
+        "liquidez_diaria": 307295000.0,
+        "dy_12m": 0.91,
+        "p_vp": 1.39,
+        "anos_listado": 17.1,
+        "retorno_total_24m": 70.1,
+        "retorno_total_5a": 71.6,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 13,
-        "perenidade": 18,
-        "renda": 19,
-        "valorizacao": 8
+        "liquidez": 14,
+        "perenidade": 19,
+        "renda": 20,
+        "valorizacao": 6
       },
-      "score": 71
+      "score": 73
     },
     {
-      "ticker": "EGIE3",
-      "nome": "Engie Brasil",
-      "setor": "Energia",
-      "post_url": "https://manjubinhainvestidor.com.br/egie3-engie-brasil-analise-de-conselho-de-administracao-11-2026/",
+      "ticker": "SUZB3",
+      "nome": "Suzano",
+      "setor": "Commodities",
+      "post_url": "https://manjubinhainvestidor.com.br/suzb3-suzano-analise-de-comunicado-ao-mercado-09-2026/",
       "metricas": {
-        "liquidez_diaria": 115895000.0,
-        "dy_12m": 3.44,
-        "p_vp": 2.48,
-        "anos_listado": 24.7,
-        "retorno_total_24m": 12.2,
-        "retorno_total_5a": 26.9,
+        "liquidez_diaria": 498358000.0,
+        "dy_12m": 0.01,
+        "p_vp": 1.28,
+        "anos_listado": 22.3,
+        "retorno_total_24m": -13.1,
+        "retorno_total_5a": 1.4,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 16,
-        "perenidade": 13,
-        "renda": 15,
-        "valorizacao": 17
+        "liquidez": 12,
+        "perenidade": 14,
+        "renda": 22,
+        "valorizacao": 20
       },
-      "score": 77
+      "score": 80
+    },
+    {
+      "ticker": "POMO4",
+      "nome": "Marcopolo",
+      "setor": "Industrial",
+      "post_url": "https://manjubinhainvestidor.com.br/pomo4-marcopolo-analise-de-comunicado-ao-mercado-11-2026-2/",
+      "metricas": {
+        "liquidez_diaria": 104041000.0,
+        "dy_12m": 5.99,
+        "p_vp": 1.05,
+        "anos_listado": 26.9,
+        "retorno_total_24m": -38.7,
+        "retorno_total_5a": 118.8,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 20,
+        "perenidade": 11,
+        "renda": 10,
+        "valorizacao": 22
+      },
+      "score": 83
     },
     {
       "ticker": "TOTS3",
@@ -752,21 +731,64 @@
       "setor": "Industrial",
       "post_url": "https://manjubinhainvestidor.com.br/tots3-totvs-analise-de-comunicado-ao-mercado-11-2026/",
       "metricas": {
-        "liquidez_diaria": 231224000.0,
-        "dy_12m": 2.2,
-        "p_vp": 3.4,
-        "anos_listado": 20.6,
-        "retorno_total_24m": 23.3,
-        "retorno_total_5a": 20.2,
+        "liquidez_diaria": 233969000.0,
+        "dy_12m": 1.98,
+        "p_vp": 3.87,
+        "anos_listado": 20.7,
+        "retorno_total_24m": 13.6,
+        "retorno_total_5a": 38.8,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 14,
-        "perenidade": 14,
-        "renda": 20,
+        "liquidez": 17,
+        "perenidade": 15,
+        "renda": 19,
         "valorizacao": 16
       },
-      "score": 78
+      "score": 84
+    },
+    {
+      "ticker": "EGIE3",
+      "nome": "Engie Brasil",
+      "setor": "Energia",
+      "post_url": "https://manjubinhainvestidor.com.br/egie3-engie-brasil-analise-de-conselho-de-administracao-11-2026/",
+      "metricas": {
+        "liquidez_diaria": 102096000.0,
+        "dy_12m": 3.83,
+        "p_vp": 1.75,
+        "anos_listado": 24.8,
+        "retorno_total_24m": 11.5,
+        "retorno_total_5a": 23.3,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 21,
+        "perenidade": 13,
+        "renda": 15,
+        "valorizacao": 17
+      },
+      "score": 87
+    },
+    {
+      "ticker": "RAIL3",
+      "nome": "Rumo",
+      "setor": "Transporte",
+      "metricas": {
+        "liquidez_diaria": 304183000.0,
+        "dy_12m": 0.62,
+        "p_vp": 2.18,
+        "anos_listado": 11.7,
+        "retorno_total_24m": 2.6,
+        "retorno_total_5a": 22.0,
+        "tag_along": 100
+      },
+      "posicoes": {
+        "liquidez": 15,
+        "perenidade": 21,
+        "renda": 21,
+        "valorizacao": 18
+      },
+      "score": 90
     },
     {
       "ticker": "ALUP11",
@@ -774,25 +796,40 @@
       "setor": "Energia",
       "post_url": "https://manjubinhainvestidor.com.br/alup11-alupar-analise-de-demonstracoes-financeiras-adicionais-11-2026/",
       "metricas": {
-        "liquidez_diaria": 54520400.0,
-        "dy_12m": 3.44,
-        "p_vp": 1.07,
-        "anos_listado": 13.5,
-        "retorno_total_24m": 30.7,
-        "retorno_total_5a": 81.8,
+        "liquidez_diaria": 61446500.0,
+        "dy_12m": 2.83,
+        "p_vp": 1.19,
+        "anos_listado": 13.6,
+        "retorno_total_24m": 36.0,
+        "retorno_total_5a": 91.1,
         "tag_along": 100
       },
       "posicoes": {
-        "liquidez": 20,
-        "perenidade": 19,
-        "renda": 16,
-        "valorizacao": 15
+        "liquidez": 22,
+        "perenidade": 20,
+        "renda": 17,
+        "valorizacao": 13
       },
-      "score": 90
+      "score": 94
     }
   ],
   "reprovados": {
     "fiis": [
+      {
+        "ticker": "RBRR11",
+        "nome": "RBR High Grade",
+        "tipo": "Papel",
+        "segmento": "TVM",
+        "post_url": "https://manjubinhainvestidor.com.br/rbrr11-dividendos-e-analise-relatorio-gerencial-11-2026/",
+        "metricas": {
+          "liquidez_diaria": 2940550.0,
+          "dy_12m": 15.45,
+          "p_vp": 0.68,
+          "anos_listado": 8.6,
+          "retorno_total_24m": 1.8
+        },
+        "motivo_exclusao": "P/VP fora da faixa 0,70-1,20"
+      },
       {
         "ticker": "VCJR11",
         "nome": "Vinci Credito Imobiliario",
@@ -800,11 +837,11 @@
         "segmento": "TVM",
         "post_url": "https://manjubinhainvestidor.com.br/vcjr11-dividendos-e-analise-informe-mensal-10-2026/",
         "metricas": {
-          "liquidez_diaria": 3645720.0,
-          "dy_12m": 17.25,
-          "p_vp": 0.69,
+          "liquidez_diaria": 2462370.0,
+          "dy_12m": 16.29,
+          "p_vp": 0.66,
           "anos_listado": 6.8,
-          "retorno_total_24m": 2.9
+          "retorno_total_24m": 23.5
         },
         "motivo_exclusao": "P/VP fora da faixa 0,70-1,20"
       },
@@ -815,11 +852,11 @@
         "segmento": "Lajes Corp.",
         "post_url": "https://manjubinhainvestidor.com.br/rcrb11-dividendos-e-analise-informe-mensal-10-2026/",
         "metricas": {
-          "liquidez_diaria": 859245.0,
-          "dy_12m": 9.95,
-          "p_vp": 0.69,
-          "anos_listado": 7.0,
-          "retorno_total_24m": 19.5
+          "liquidez_diaria": 945730.0,
+          "dy_12m": 9.65,
+          "p_vp": 0.67,
+          "anos_listado": 7.1,
+          "retorno_total_24m": 34.5
         },
         "motivo_exclusao": "P/VP fora da faixa 0,70-1,20"
       },
@@ -830,11 +867,11 @@
         "segmento": "TVM",
         "post_url": "https://manjubinhainvestidor.com.br/oujp11-dividendos-e-analise-informe-mensal-09-2026/",
         "metricas": {
-          "liquidez_diaria": 647924.0,
-          "dy_12m": 21.21,
-          "p_vp": 0.65,
+          "liquidez_diaria": 765879.0,
+          "dy_12m": 25.05,
+          "p_vp": 0.57,
           "anos_listado": 9.1,
-          "retorno_total_24m": 17.6
+          "retorno_total_24m": 20.4
         },
         "motivo_exclusao": "P/VP fora da faixa 0,70-1,20"
       },
@@ -845,11 +882,11 @@
         "segmento": "Logistico",
         "post_url": "https://manjubinhainvestidor.com.br/gare11-guardian-real-estate-informe-mensal-06-2026/",
         "metricas": {
-          "liquidez_diaria": 7141080.0,
-          "dy_12m": 12.02,
-          "p_vp": 0.91,
+          "liquidez_diaria": 7550820.0,
+          "dy_12m": 11.18,
+          "p_vp": 0.89,
           "anos_listado": 2.7,
-          "retorno_total_24m": 11.6
+          "retorno_total_24m": 22.7
         },
         "motivo_exclusao": "menos de 5 anos de listagem"
       },
@@ -860,11 +897,11 @@
         "segmento": "TVM",
         "post_url": "https://manjubinhainvestidor.com.br/knsc11-kinea-securities-informe-mensal-06-2026/",
         "metricas": {
-          "liquidez_diaria": 5953780.0,
-          "dy_12m": 12.77,
-          "p_vp": 0.99,
-          "anos_listado": 4.7,
-          "retorno_total_24m": 29.9
+          "liquidez_diaria": 7847010.0,
+          "dy_12m": 12.03,
+          "p_vp": 0.96,
+          "anos_listado": 4.8,
+          "retorno_total_24m": 29.1
         },
         "motivo_exclusao": "menos de 5 anos de listagem"
       },
@@ -875,11 +912,11 @@
         "segmento": "Logistico",
         "post_url": "https://manjubinhainvestidor.com.br/trbl11-tellus-rio-bravo-logistica-relatorio-gerencial-06-2026/",
         "metricas": {
-          "liquidez_diaria": 571516.0,
-          "dy_12m": 20.9,
-          "p_vp": 0.59,
-          "anos_listado": 3.2,
-          "retorno_total_24m": -19.4
+          "liquidez_diaria": 658500.0,
+          "dy_12m": 20.59,
+          "p_vp": 0.55,
+          "anos_listado": 3.3,
+          "retorno_total_24m": -9.4
         },
         "motivo_exclusao": "menos de 5 anos de listagem; P/VP fora da faixa 0,70-1,20"
       },
@@ -890,11 +927,11 @@
         "segmento": "Lajes Corp.",
         "post_url": "https://manjubinhainvestidor.com.br/pvbi11-vbi-prime-properties-informe-mensal-06-2026/",
         "metricas": {
-          "liquidez_diaria": 5296580.0,
-          "dy_12m": 8.13,
-          "p_vp": 0.58,
+          "liquidez_diaria": 6165360.0,
+          "dy_12m": 7.0,
+          "p_vp": 0.6,
           "anos_listado": 2.8,
-          "retorno_total_24m": -10.6
+          "retorno_total_24m": 0.3
         },
         "motivo_exclusao": "menos de 5 anos de listagem; P/VP fora da faixa 0,70-1,20"
       },
@@ -906,12 +943,12 @@
         "post_url": "https://manjubinhainvestidor.com.br/irdm11-iridium-recebiveis-imobiliarios-fatos-relevantes-06-2026/",
         "metricas": {
           "liquidez_diaria": 0.0,
-          "dy_12m": 3.45,
+          "dy_12m": 0.0,
           "p_vp": 0.74,
           "anos_listado": 0.7,
           "retorno_total_24m": 0.0
         },
-        "motivo_exclusao": "liquidez abaixo de R$500 mil/dia; menos de 5 anos de listagem"
+        "motivo_exclusao": "liquidez abaixo de R$500 mil/dia; menos de 5 anos de listagem; sem distribuicao nos ultimos 12m"
       },
       {
         "ticker": "BTHF11",
@@ -919,11 +956,11 @@
         "tipo": "FoF",
         "segmento": "",
         "metricas": {
-          "liquidez_diaria": 4284050.0,
-          "dy_12m": 14.34,
-          "p_vp": 0.88,
-          "anos_listado": 1.8,
-          "retorno_total_24m": 34.7
+          "liquidez_diaria": 4523710.0,
+          "dy_12m": 14.85,
+          "p_vp": 0.87,
+          "anos_listado": 1.9,
+          "retorno_total_24m": 32.7
         },
         "motivo_exclusao": "menos de 5 anos de listagem"
       },
@@ -935,12 +972,12 @@
         "post_url": "https://manjubinhainvestidor.com.br/rbrf11-rbr-alpha-multiestrategia-outros-comunicados-07-2026-2/",
         "metricas": {
           "liquidez_diaria": 0.0,
-          "dy_12m": 1.8,
+          "dy_12m": 0.0,
           "p_vp": 0.78,
           "anos_listado": 9.1,
-          "retorno_total_24m": 16.1
+          "retorno_total_24m": 28.6
         },
-        "motivo_exclusao": "liquidez abaixo de R$500 mil/dia"
+        "motivo_exclusao": "liquidez abaixo de R$500 mil/dia; sem distribuicao nos ultimos 12m"
       },
       {
         "ticker": "PATL11",
@@ -950,10 +987,10 @@
         "post_url": "https://manjubinhainvestidor.com.br/patl11-patria-logistica-distribuicoes-07-2026/",
         "metricas": {
           "liquidez_diaria": 0.0,
-          "dy_12m": 6.36,
-          "p_vp": 201.67,
-          "anos_listado": 2.7,
-          "retorno_total_24m": 87.7
+          "dy_12m": 4.6,
+          "p_vp": 202.62,
+          "anos_listado": 2.8,
+          "retorno_total_24m": 92.2
         },
         "motivo_exclusao": "liquidez abaixo de R$500 mil/dia; menos de 5 anos de listagem; P/VP fora da faixa 0,70-1,20"
       },
@@ -979,11 +1016,11 @@
         "segmento": null,
         "post_url": "",
         "metricas": {
-          "liquidez_diaria": 4280920.0,
-          "dy_12m": 15.62,
-          "p_vp": 0.37,
+          "liquidez_diaria": 5484060.0,
+          "dy_12m": 15.08,
+          "p_vp": 0.67,
           "anos_listado": 2.8,
-          "retorno_total_24m": 6.3
+          "retorno_total_24m": 6.7
         },
         "motivo_exclusao": "menos de 5 anos de listagem; P/VP fora da faixa 0,70-1,20"
       },
@@ -994,11 +1031,11 @@
         "segmento": "TVM",
         "post_url": "https://manjubinhainvestidor.com.br/hctr11-hectare-ce-relatorio-gerencial-07-2026/",
         "metricas": {
-          "liquidez_diaria": 567124.0,
-          "dy_12m": 26.44,
-          "p_vp": 0.12,
-          "anos_listado": 7.3,
-          "retorno_total_24m": -39.3
+          "liquidez_diaria": 563328.0,
+          "dy_12m": 31.46,
+          "p_vp": 0.1,
+          "anos_listado": 7.4,
+          "retorno_total_24m": -16.0
         },
         "motivo_exclusao": "P/VP fora da faixa 0,70-1,20"
       }
@@ -1010,43 +1047,12 @@
         "setor": "Commodities",
         "post_url": "https://manjubinhainvestidor.com.br/klbn11-klabin-analise-de-comunicado-ao-mercado-10-2026/",
         "metricas": {
-          "liquidez_diaria": 126617000.0,
-          "dy_12m": 6.75,
-          "p_vp": 2.17,
-          "anos_listado": 12.8,
-          "retorno_total_24m": -18.0,
+          "liquidez_diaria": 130017000.0,
+          "dy_12m": 5.44,
+          "p_vp": 2.1,
+          "anos_listado": 12.9,
+          "retorno_total_24m": -17.4,
           "retorno_total_5a": -0.9,
-          "tag_along": 100
-        },
-        "motivo_exclusao": "retorno total negativo em 5 anos"
-      },
-      {
-        "ticker": "SUZB3",
-        "nome": "Suzano",
-        "setor": "Commodities",
-        "post_url": "https://manjubinhainvestidor.com.br/suzb3-suzano-analise-de-comunicado-ao-mercado-09-2026/",
-        "metricas": {
-          "liquidez_diaria": 374757000.0,
-          "dy_12m": 0.01,
-          "p_vp": 1.28,
-          "anos_listado": 22.2,
-          "retorno_total_24m": -17.1,
-          "retorno_total_5a": -4.3,
-          "tag_along": 100
-        },
-        "motivo_exclusao": "retorno total negativo em 5 anos"
-      },
-      {
-        "ticker": "RAIL3",
-        "nome": "Rumo",
-        "setor": "Transporte",
-        "metricas": {
-          "liquidez_diaria": 259050000.0,
-          "dy_12m": 0.79,
-          "p_vp": 1.77,
-          "anos_listado": 11.6,
-          "retorno_total_24m": -18.8,
-          "retorno_total_5a": -17.7,
           "tag_along": 100
         },
         "motivo_exclusao": "retorno total negativo em 5 anos"
@@ -1057,12 +1063,12 @@
         "setor": "Commodities",
         "post_url": "https://manjubinhainvestidor.com.br/prio3-prio-comunicado-ao-mercado-06-2026/",
         "metricas": {
-          "liquidez_diaria": 621425000.0,
+          "liquidez_diaria": 670628000.0,
           "dy_12m": 0.0,
-          "p_vp": 2.21,
-          "anos_listado": 16.0,
-          "retorno_total_24m": 78.1,
-          "retorno_total_5a": 245.6,
+          "p_vp": 1.81,
+          "anos_listado": 16.1,
+          "retorno_total_24m": 53.8,
+          "retorno_total_5a": 164.0,
           "tag_along": 100
         },
         "motivo_exclusao": "sem dividendos nos ultimos 12m"
@@ -1073,15 +1079,15 @@
         "setor": "Saude",
         "post_url": "https://manjubinhainvestidor.com.br/rdor3-rede-dor-aviso-aos-acionistas-06-2026/",
         "metricas": {
-          "liquidez_diaria": 372011000.0,
-          "dy_12m": 13.56,
-          "p_vp": 3.42,
-          "anos_listado": 5.9,
-          "retorno_total_24m": 23.2,
-          "retorno_total_5a": -23.8,
+          "liquidez_diaria": 389135000.0,
+          "dy_12m": 10.86,
+          "p_vp": 4.15,
+          "anos_listado": 6.0,
+          "retorno_total_24m": 65.1,
+          "retorno_total_5a": 13.7,
           "tag_along": 100
         },
-        "motivo_exclusao": "menos de 8 anos de listagem; retorno total negativo em 5 anos"
+        "motivo_exclusao": "menos de 8 anos de listagem"
       },
       {
         "ticker": "EMBR3",
@@ -1105,12 +1111,12 @@
         "setor": "Consumo",
         "post_url": "https://manjubinhainvestidor.com.br/rent3-localiza-documentos-de-oferta-de-distribuicao-publica-07-2026/",
         "metricas": {
-          "liquidez_diaria": 689446000.0,
-          "dy_12m": 7.58,
-          "p_vp": 1.16,
-          "anos_listado": 21.4,
-          "retorno_total_24m": -5.4,
-          "retorno_total_5a": -36.9,
+          "liquidez_diaria": 699135000.0,
+          "dy_12m": 6.68,
+          "p_vp": 1.29,
+          "anos_listado": 21.5,
+          "retorno_total_24m": 23.5,
+          "retorno_total_5a": -28.6,
           "tag_along": 100
         },
         "motivo_exclusao": "retorno total negativo em 5 anos"
@@ -1121,12 +1127,12 @@
         "setor": "Commodities",
         "post_url": "https://manjubinhainvestidor.com.br/csan3-cosan-comunicado-ao-mercado-07-2026/",
         "metricas": {
-          "liquidez_diaria": 184511000.0,
+          "liquidez_diaria": 193242000.0,
           "dy_12m": 0.0,
-          "p_vp": 1.86,
+          "p_vp": 2.95,
           "anos_listado": 21.0,
-          "retorno_total_24m": -71.4,
-          "retorno_total_5a": -88.3,
+          "retorno_total_24m": -49.0,
+          "retorno_total_5a": -81.9,
           "tag_along": 100
         },
         "motivo_exclusao": "sem dividendos nos ultimos 12m; retorno total negativo em 5 anos"
@@ -1137,12 +1143,12 @@
         "setor": "Saude",
         "post_url": "https://manjubinhainvestidor.com.br/hapv3-hapvida-regimento-interno-do-conselho-de-administracao-07-2026/",
         "metricas": {
-          "liquidez_diaria": 83438100.0,
+          "liquidez_diaria": 96413500.0,
           "dy_12m": 0.0,
-          "p_vp": 0.04,
-          "anos_listado": 8.5,
-          "retorno_total_24m": -90.6,
-          "retorno_total_5a": -97.5,
+          "p_vp": 0.07,
+          "anos_listado": 8.6,
+          "retorno_total_24m": -80.0,
+          "retorno_total_5a": -95.2,
           "tag_along": 100
         },
         "motivo_exclusao": "sem dividendos nos ultimos 12m; retorno total negativo em 5 anos"
@@ -1153,12 +1159,12 @@
         "setor": "Financeiro",
         "post_url": "https://manjubinhainvestidor.com.br/irbr3-irb-brasil-regimento-interno-de-comites-07-2026/",
         "metricas": {
-          "liquidez_diaria": 68627900.0,
-          "dy_12m": 2.83,
-          "p_vp": 0.86,
+          "liquidez_diaria": 64507000.0,
+          "dy_12m": 2.38,
+          "p_vp": 1.12,
           "anos_listado": 9.3,
-          "retorno_total_24m": 45.4,
-          "retorno_total_5a": -44.9,
+          "retorno_total_24m": 81.8,
+          "retorno_total_5a": -24.8,
           "tag_along": 100
         },
         "motivo_exclusao": "retorno total negativo em 5 anos"
